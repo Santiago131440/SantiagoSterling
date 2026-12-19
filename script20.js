@@ -1356,9 +1356,10 @@ Proyectos destacados:
      ========================================================================== */
   const FORMACION = {
     tecnologica: {
-      title: "Formación tecnológica",
+      title: "Formación Superior",
       items: [
-        { name: "Tecnología en análisis y desarrollo de software", meta: ["Servicio Nacional de Aprendizaje (SENA)", "Estado: en curso"] },
+        { name: "Ingeniería de software", meta: ["Universidad Minuto de Dios", "Estado: En curso"] },
+        { name: "Tecnología en análisis y desarrollo de software", meta: ["Servicio Nacional de Aprendizaje (SENA)", "Estado: culminado", "Certificación: 09 de diciembre de 2026"] },
         { name: "Tecnología en gestión de la producción industrial", meta: ["Servicio Nacional de Aprendizaje (SENA)", "Estado: culminado", "Certificación: 25 de noviembre de 2016"] }
       ]
     },
