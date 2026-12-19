@@ -1366,7 +1366,7 @@ Proyectos destacados:
     diplomado: {
       title: "Diplomado",
       items: [
-        { name: "Diplomado en Gerencia de Producción", meta: ["Servicio Nacional de Aprendizaje (SENA)", "Estado: culminado"] }
+        { name: "Diplomado en Gerencia de Producción", meta: ["Universidad Autónoma de Occidente", "Estado: culminado"] }
       ]
     },
     backend: {
